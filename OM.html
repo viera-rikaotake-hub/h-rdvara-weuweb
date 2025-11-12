@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <title>Om</title>
+</head>
+<style> 
+
+body{ background-color: #faf8f6;}
+
+    
+    .title {text-align: center;
+    color:#800080;
+    font-size: 45px;
+    font-family: monospace ;
+text-decoration: none;}
+
+    
+  .button{background-color: #a75aa2;
+      border: none;
+      padding: 15px 32px;
+      text-align: center;
+      font-size: 22px;
+      border-radius: 5px;
+      transition-duration: 0.5s;
+      display:block;
+      margin: 3px 3px;
+      right: 300px ;
+      font-family: monospace;
+      text-decoration: none;}
+
+.button1 {color: #470047;
+position:absolute;
+right: 502px;}
+.button1:hover{background-color: #b16cad;}
+
+.button2 {color: #470047;
+position:absolute;
+right: 285px;}
+.button2:hover{background-color: #b16cad;}
+
+.button3 {color: #470047;
+position:absolute;
+right: 105px;}
+.button3:hover{background-color: #b16cad;}
+
+.button4 {color: #470047;
+position:absolute;
+right: 10px;}
+.button4:hover{background-color: #b16cad;}
+img{ width: 250px; height: 344px; padding-top: 65px; padding-left: 15px;}
+
+h2{ position: absolute;
+    left: 285px;
+    top:140px;
+    font-family: monospace;
+    font-size: 35px;
+    color: #800080;}
+
+pre {position: absolute;
+    font-family: monospace;
+    font-size: 22px;
+    top: 190px;
+    left: 273px;
+color: #bf7fbf;
+padding: 15px 15px;}
+
+div {text-align: center;
+    padding-bottom: 16px;
+border-bottom: 6px double black;
+font-family: monospace;
+font-size: 45px;}
+
+.dropbtn {
+  background-color: #3498DB;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;}
+
+.dropbtn:hover, .dropbtn:focus {
+  background-color: #2980B9;}
+
+.dropdown {
+  position: relative;
+  display: inline-block;}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 60px;
+  overflow: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;}
+
+.dropdown a:hover {background-color: #ddd;}
+
+.show {display: block;}
+</style>
+</head>
+<body>
+<div>
+        <a class="title" href="Main sida.html" title=""></a>
+    </div>
+
+    
+    <a class="button button1" href="Historia.html">Historian</a>
+    <a class="button button2" href="Funktion.html">Funktionen</a>
+    <a class="button button3" href="Delar.html">Delarna</a>
+    <a class="button button4" disabled="">Om</a>
+<h2></h2> 
+<img src="">
+
+<div class="dropdown">
+        <button onclick="myFunction()" class="dropbtn">Dropdown</button>
+        <div id="myDropdown" class="dropdown-content">
+          <a href="#home">Home</a>
+      
+        </div>
+      </div>
+</body>
+<script>
+    /* When the user clicks on the button, 
+    toggle between hiding and showing the dropdown content */
+    function myFunction() {
+      document.getElementById("myDropdown").classList.toggle("show");
+    }
+    
+    // Close the dropdown if the user clicks outside of it
+    window.onclick = function(event) {
+      if (!event.target.matches('.dropbtn')) {
+        var dropdowns = document.getElementsByClassName("dropdown-content");
+        var i;
+        for (i = 0; i < dropdowns.length; i++) {
+          var openDropdown = dropdowns[i];
+          if (openDropdown.classList.contains('show')) {
+            openDropdown.classList.remove('show');
+          }
+        }
+      }
+    }
+    </script>
+</html>

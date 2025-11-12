@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8"/>
+<title>Delar</title>
+<style> 
+   
+body{ background-color: #faf8f6;}
+ 
+    .title{ text-align:center;
+    color:#800080;
+    font-size: 45px;
+text-decoration: none;
+padding: 20px 20px;}
+
+pre {position: absolute;
+        font-family: monospace;
+        font-size: 22px;
+        top: 280px;
+        right: 10px;
+    color: #bf7fbf;
+    padding: 15px 15px;}
+    
+    .button{background-color: #a75aa2;
+    border: none;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 22px;
+    border-radius: 5px;
+
+    transition-duration: 0.5s;
+    display:block;
+    margin: 3px 3px;
+    right: 300px ; 
+    font-family: monospace;
+text-decoration: none;}
+    
+    a.button1 {color: #470047;
+    position:absolute;
+    right: 502px;}
+    a.button1:hover{background-color: #b16cad;}
+    
+    a.button2 {color: #470047;
+    position:absolute;
+    right: 285px;}
+    a.button2:hover{background-color: #b16cad;}
+    
+    a.button3 {color: #470047;
+    position:absolute;
+    right: 105px;}
+    a.button3:hover{background-color: #b16cad;}
+    
+    a.button4 {color: #470047;
+    position:absolute;
+    right: 10px;}
+    a.button4:hover{background-color: #b16cad;}
+
+    div {text-align: center;
+    padding-bottom: 16px;
+border-bottom: 5px double black;
+font-family: monospace;}
+</style> 
+
+<body>
+   <div id="body">
+         <a class="title" href="Main sida.html" title=""></a>
+     </div>
+     <a class="button button1" href="Historia.html">Historian</a>
+     <a class="button button2" href="Funktion.html">Funktionen</a>
+     <a class="button button3" disabled="">Delarna</a>
+     <a class="button button4" href="OM.html">Om</a>
+      
+<!-- Slideshow container -->
+<div class="slideshow-container">
+
+    <!-- Full-width images with number and caption text -->
+    <div class="Slideshow">
+      <img src="">
+      <div class="text">1 / 6</div>
+    </div>
+  
+    <div class="Slideshow">
+      <img src="" >
+      <div class="text">2 / 6</div>
+    </div>
+  
+    <div class="Slideshow">
+      <img src="">
+      <div class="text">3 / 6</div>
+    </div>
+
+    <div class="Slideshow">
+        <img src="">
+        <div class="text">4 / 6</div>
+      </div>
+
+      <div class="Slideshow">
+        <img src="">
+        <div class="text">5 / 6</div>
+      </div>
+
+      <div class="Slideshow">
+        <img src="">
+        <div class="text">6 / 6</div>
+      </div>
+  
+  <!-- The dots/circles -->
+  <div style="text-align:center">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+    <span class="dot" onclick="currentSlide(5)"></span>
+    <span class="dot" onclick="currentSlide(6)"></span>
+  </div>
+
+  <pre></pre>
+</body>
+
+<script>
+    let slideIndex = 0;
+    showSlides();
+    
+    function showSlides() {
+      let i;
+      let slides = document.getElementsByClassName("Slideshow");
+      let dots = document.getElementsByClassName("dot");
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";  
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {slideIndex = 1}    
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex-1].style.display = "block";  
+      dots[slideIndex-1].className += " active";
+      setTimeout(showSlides, 2000); // Change image every 2 seconds
+    }
+    </script>
+    </html>
